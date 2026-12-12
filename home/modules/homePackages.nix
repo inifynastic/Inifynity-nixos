@@ -25,7 +25,7 @@
 	
 	# IDE / Text Editors
 	qt6Packages.qttools	
-	#vscode
+	vscode
 	emacs-pgtk
 	geany
 	neovim
@@ -33,7 +33,6 @@
 	
 	# Wayland Desktop
   	discord
-	floorp-bin
 	vivaldi
 	tor
 	
